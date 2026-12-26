@@ -1,0 +1,2119 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Мои финансы">
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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">
+  <title>Мои финансы</title>
+
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html,
+    body {
+      width: 100%;
+      max-width: 100%;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    body {
+      padding: 16px;
+      padding-top: calc(16px + env(safe-area-inset-top));
+      padding-bottom: calc(28px + env(safe-area-inset-bottom));
+      background: #101827;
+      color: white;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 650px;
+      min-width: 0;
+      margin: 0 auto;
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 0;
+    }
+
+    h2 {
+      font-size: 19px;
+      margin: 0 0 14px;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .icon-btn {
+      background: #1d293b;
+      border: 1px solid #394960;
+      border-radius: 11px;
+      padding: 10px 13px;
+      font-size: 15px;
+      line-height: 1;
+      color: #e2e8f0;
+      flex-shrink: 0;
+    }
+
+    .period-bar {
+      background: #1d293b;
+      border-radius: 14px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .period-modes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      background: #101827;
+      padding: 4px;
+      border-radius: 10px;
+    }
+
+    .period-mode-btn {
+      background: transparent;
+      color: #9caec4;
+      padding: 8px 10px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .period-mode-btn.active {
+      background: #2865c5;
+      color: #ffffff;
+    }
+
+    .month-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .month-arrow {
+      background: #101827;
+      border: 1px solid #394960;
+      border-radius: 9px;
+      width: 40px;
+      height: 38px;
+      padding: 0;
+      font-size: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .month-label {
+      flex: 1;
+      text-align: center;
+      font-size: 15px;
+      font-weight: 700;
+      color: #f1f5f9;
+      background: transparent;
+      padding: 6px 4px;
+      text-transform: capitalize;
+    }
+
+    .card {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      overflow: hidden;
+      background: #1d293b;
+      padding: 18px;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    input,
+    textarea {
+      font-family: inherit;
+      color: white;
+      font-size: 16px;
+    }
+
+    input:not([type="checkbox"]),
+    textarea {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      box-sizing: border-box;
+      padding: 12px;
+      border: 1px solid #394960;
+      border-radius: 9px;
+      background: #101827;
+      color: white;
+      font-size: 16px;
+    }
+
+    input[type="date"],
+    input[type="time"] {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      min-height: 48px;
+      padding: 10px 12px;
+      margin: 0;
+      box-sizing: border-box;
+      font-size: 16px;
+      line-height: 1.3;
+      text-align: left;
+      -webkit-appearance: none;
+      appearance: none;
+      border: 1px solid #394960;
+      border-radius: 9px;
+      background: #101827;
+      color: white;
+    }
+
+    textarea {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    label {
+      display: block;
+      width: 100%;
+      margin: 12px 0 6px;
+      color: #b9c6d8;
+      font-size: 14px;
+    }
+
+    .checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+      cursor: pointer;
+      color: #e2e8f0;
+      font-size: 15px;
+    }
+
+    input[type="checkbox"] {
+      width: 20px;
+      height: 20px;
+      margin: 0;
+      accent-color: #3985ff;
+      flex-shrink: 0;
+    }
+
+    .chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .chip-btn {
+      background: #101827;
+      border: 1px solid #394960;
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      color: #cbd5e1;
+      flex: 0 1 auto;
+    }
+
+    .chip-btn.active {
+      background: #2865c5;
+      border-color: #3985ff;
+      color: #ffffff;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 4px;
+    }
+
+    .category-grid .chip-btn {
+      text-align: left;
+      padding: 10px 11px;
+      font-size: 14px;
+    }
+
+    .break-custom-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .break-custom-wrap input {
+      width: 110px;
+      flex: 0 0 110px;
+      padding: 9px 10px;
+    }
+
+    .preview-box {
+      margin-top: 14px;
+      padding: 11px 13px;
+      border-radius: 10px;
+      background: #101827;
+      border: 1px solid #2b3c54;
+      font-size: 13px;
+      line-height: 1.45;
+      color: #cbd5e1;
+    }
+
+    .preview-box strong {
+      color: #50df9a;
+    }
+
+    .preview-box.warn {
+      border-color: #a83c4b;
+      color: #fca5a5;
+    }
+
+    button {
+      border: none;
+      border-radius: 10px;
+      padding: 14px;
+      cursor: pointer;
+      font-size: 15px;
+      font-weight: bold;
+      color: white;
+      touch-action: manipulation;
+      transition: opacity 0.15s ease, transform 0.08s ease;
+    }
+
+    button:active {
+      opacity: 0.85;
+      transform: scale(0.985);
+    }
+
+    .primary {
+      background: #3985ff;
+      width: 100%;
+      margin-top: 14px;
+    }
+
+    .secondary {
+      background: #2b3c54;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .edit {
+      background: #394960;
+    }
+
+    .delete {
+      background: #a83c4b;
+    }
+
+    .menu-button {
+      width: 100%;
+      min-width: 0;
+      min-height: 115px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 18px;
+    }
+
+    .earn-button {
+      background: #2865c5;
+    }
+
+    .expense-button {
+      background: #a83c4b;
+    }
+
+    .back-button {
+      background: #394960;
+      width: 100%;
+      margin-bottom: 14px;
+    }
+
+    .stat {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin: 10px 0;
+      color: #cbd5e1;
+    }
+
+    .stat span {
+      min-width: 0;
+    }
+
+    .stat b {
+      text-align: right;
+    }
+
+    .amount {
+      font-size: 28px;
+      font-weight: bold;
+      overflow-wrap: anywhere;
+    }
+
+    .green {
+      color: #50df9a;
+    }
+
+    .red {
+      color: #ff7777;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #101827;
+      border: 1px solid #394960;
+      color: #cbd5e1;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+
+    .badge.night {
+      border-color: #6366f1;
+      color: #c7d2fe;
+    }
+
+    .badge.holiday {
+      border-color: #eab308;
+      color: #fde047;
+    }
+
+    .cat-breakdown {
+      margin-top: 12px;
+    }
+
+    .cat-row {
+      margin-bottom: 10px;
+    }
+
+    .cat-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .cat-row-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      margin-bottom: 4px;
+      color: #e2e8f0;
+    }
+
+    .cat-bar-bg {
+      width: 100%;
+      height: 7px;
+      background: #101827;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .cat-bar-fill {
+      height: 100%;
+      background: #ff7777;
+      border-radius: 999px;
+    }
+
+    .day {
+      border-bottom: 1px solid #394960;
+      padding: 13px 0;
+      overflow-wrap: anywhere;
+    }
+
+    .day:last-child {
+      border: none;
+    }
+
+    .actions {
+      display: flex;
+      gap: 8px;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    .actions button {
+      flex: 1;
+      min-width: 0;
+      padding: 11px;
+    }
+
+    .small {
+      font-size: 12px;
+      color: #9caec4;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #394960;
+      margin: 14px 0;
+    }
+
+    #status {
+      font-size: 12px;
+      color: #50df9a;
+      margin: 0 0 12px;
+      min-height: 16px;
+    }
+
+    #status.warn {
+      color: #fbbf24;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      width: 100%;
+      min-width: 0;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: calc(24px + env(safe-area-inset-bottom));
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      border: 1px solid #394960;
+      color: #ffffff;
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 14px;
+      max-width: calc(100% - 32px);
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1000;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .toast.error {
+      border-color: #a83c4b;
+      background: #2b141a;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.65);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 1100;
+    }
+
+    .modal-box {
+      background: #1d293b;
+      border: 1px solid #394960;
+      border-radius: 15px;
+      padding: 20px;
+      width: 100%;
+      max-width: 350px;
+    }
+
+    .modal-text {
+      margin: 0 0 18px;
+      font-size: 15px;
+      line-height: 1.45;
+      color: #f1f5f9;
+      white-space: pre-line;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 10px;
+    }
+
+    .modal-actions button {
+      flex: 1;
+      padding: 12px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div id="periodBar" class="period-bar">
+      <div class="period-modes">
+        <button type="button" class="period-mode-btn active" id="modeMonthBtn">По месяцам</button>
+        <button type="button" class="period-mode-btn" id="modeAllBtn">За всё время</button>
+      </div>
+      <div class="month-nav" id="monthNav">
+        <button type="button" class="month-arrow" id="prevMonthBtn" aria-label="Предыдущий месяц">‹</button>
+        <button type="button" class="month-label" id="currentMonthBtn" title="Перейти к текущему месяцу"></button>
+        <button type="button" class="month-arrow" id="nextMonthBtn" aria-label="Следующий месяц">›</button>
+      </div>
+    </div>
+
+    <section id="mainMenu">
+
+      <div class="top-bar">
+        <h1>💰 Мои финансы</h1>
+        <button type="button" class="icon-btn" id="openSettingsBtn" aria-label="Настройки">⚙️ Настройки</button>
+      </div>
+      <div id="status"></div>
+
+      <div class="card">
+        <p class="small" id="balanceCaption">ОСТАТОК ЗА МЕСЯЦ</p>
+        <div class="amount green" id="balance">0 ₩</div>
+
+        <hr class="divider">
+
+        <div class="stat">
+          <span>💵 Заработано:</span>
+          <b class="green" id="earned">0 ₩</b>
+        </div>
+
+        <div class="stat">
+          <span>💸 Потрачено:</span>
+          <b class="red" id="spent">0 ₩</b>
+        </div>
+
+        <div class="small" id="periodCounts" style="margin-top:10px"></div>
+      </div>
+
+      <div class="menu-grid">
+        <button type="button" class="menu-button earn-button" id="openEarnBtn">
+          <span style="font-size:32px">💰</span>
+          Заработок
+          <span class="small">Рабочие смены</span>
+        </button>
+
+        <button type="button" class="menu-button expense-button" id="openExpenseBtn">
+          <span style="font-size:32px">💸</span>
+          Расход
+          <span class="small">Мои покупки</span>
+        </button>
+      </div>
+
+    </section>
+
+
+    <section id="earnSection" class="hidden">
+
+      <button type="button" class="back-button" id="backFromEarnBtn">
+        ← Назад в главное меню
+      </button>
+
+      <h1 style="margin-bottom:14px">💰 Заработок</h1>
+
+      <div class="card">
+        <h2 id="earnStatsTitle">📊 Моя зарплата</h2>
+
+        <div class="stat">
+          <span>Отработано часов:</span>
+          <b id="totalHours">0 ч.</b>
+        </div>
+
+        <div class="stat">
+          <span>Обычные часы:</span>
+          <b id="normalHours">0 ч.</b>
+        </div>
+
+        <div class="stat">
+          <span>Переработка:</span>
+          <b id="overtimeHours">0 ч.</b>
+        </div>
+
+        <div class="stat">
+          <span>Праздничные часы:</span>
+          <b id="holidayHours">0 ч.</b>
+        </div>
+
+        <hr class="divider">
+
+        <p class="small" style="margin:0 0 4px">ОБЩИЙ ЗАРАБОТОК</p>
+        <div class="amount green" id="totalMoney">0 ₩</div>
+      </div>
+
+      <div class="card">
+        <h2 id="shiftFormTitle">📝 Добавить рабочий день</h2>
+
+        <label for="date">Дата начала смены</label>
+        <input type="date" id="date">
+
+        <div class="row-2">
+          <div>
+            <label for="start">Начало</label>
+            <input type="time" id="start" value="08:30">
+          </div>
+          <div>
+            <label for="end">Конец</label>
+            <input type="time" id="end" value="17:00">
+          </div>
+        </div>
+
+        <label>Перерыв (мин)</label>
+        <div class="chip-row" id="breakChips">
+          <button type="button" class="chip-btn" data-break="0">Без перерыва</button>
+          <button type="button" class="chip-btn active" data-break="30">30 мин</button>
+          <button type="button" class="chip-btn" data-break="60">60 мин</button>
+        </div>
+        <div class="break-custom-wrap">
+          <input type="number" id="breakInput" inputmode="numeric" min="0" max="480" step="5" value="30">
+          <span class="small">минут (можно ввести вручную)</span>
+        </div>
+
+        <label class="checkbox-label" for="holiday">
+          <input type="checkbox" id="holiday">
+          <span id="holidayLabelText">Праздничный день (×2)</span>
+        </label>
+
+        <div id="shiftPreview" class="preview-box"></div>
+
+        <button type="button" class="primary" id="saveButton">
+          Добавить смену
+        </button>
+
+        <button type="button" class="edit hidden" id="cancelButton" style="width:100%;margin-top:8px">
+          Отменить редактирование
+        </button>
+      </div>
+
+      <div class="card">
+        <h2>📅 История работы</h2>
+        <div id="history">Пока нет записей.</div>
+      </div>
+
+    </section>
+
+
+    <section id="expenseSection" class="hidden">
+
+      <button type="button" class="back-button" id="backFromExpenseBtn">
+        ← Назад в главное меню
+      </button>
+
+      <h1 style="margin-bottom:14px">💸 Расходы</h1>
+
+      <div class="card">
+        <h2 id="expenseStatsTitle">📊 Мои расходы</h2>
+
+        <p class="small" style="margin:0 0 4px">ВСЕГО ПОТРАЧЕНО</p>
+        <div class="amount red" id="expenseTotal">0 ₩</div>
+
+        <hr class="divider">
+
+        <div class="stat">
+          <span>Заработано за период:</span>
+          <b class="green" id="expenseEarned">0 ₩</b>
+        </div>
+
+        <div class="stat">
+          <span>Потрачено за период:</span>
+          <b class="red" id="expenseSpent">0 ₩</b>
+        </div>
+
+        <div class="stat">
+          <span>Остаток за период:</span>
+          <b class="green" id="expenseBalance">0 ₩</b>
+        </div>
+
+        <div id="categoryBreakdownWrap" class="hidden">
+          <hr class="divider">
+          <p class="small" style="margin:0 0 10px">РАСХОДЫ ПО КАТЕГОРИЯМ</p>
+          <div id="categoryBreakdown" class="cat-breakdown"></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2 id="expenseFormTitle">➕ Добавить расход</h2>
+
+        <label for="expenseDate">Дата</label>
+        <input type="date" id="expenseDate">
+
+        <label>Категория</label>
+        <div class="category-grid" id="categoryGrid"></div>
+
+        <label for="expenseAmount" id="expenseAmountLabel">Сумма (₩)</label>
+        <input type="number" id="expenseAmount" inputmode="numeric" min="1" step="1" placeholder="0">
+
+        <label for="expenseDescription">Комментарий (необязательно)</label>
+        <textarea id="expenseDescription" placeholder="..."></textarea>
+
+        <button type="button" class="primary" id="expenseSaveButton">
+          Добавить расход
+        </button>
+
+        <button type="button" class="edit hidden" id="expenseCancelButton" style="width:100%;margin-top:8px">
+          Отменить редактирование
+        </button>
+      </div>
+
+      <div class="card">
+        <h2>📋 История расходов</h2>
+        <div id="expenseHistory">Пока нет расходов.</div>
+      </div>
+
+    </section>
+
+
+    <section id="settingsSection" class="hidden">
+
+      <button type="button" class="back-button" id="backFromSettingsBtn">
+        ← Назад в главное меню
+      </button>
+
+      <h1 style="margin-bottom:14px">⚙️ Настройки</h1>
+
+      <div class="card">
+        <h2>💼 Параметры зарплаты</h2>
+
+        <label for="setRate">Часовая ставка</label>
+        <input type="number" id="setRate" inputmode="decimal" min="1" step="100">
+
+        <label>Валюта</label>
+        <div class="chip-row" id="currencyChips">
+          <button type="button" class="chip-btn" data-cur="₩">₩ Вона</button>
+          <button type="button" class="chip-btn" data-cur="₸">₸ Тенге</button>
+          <button type="button" class="chip-btn" data-cur="₽">₽ Рубль</button>
+          <button type="button" class="chip-btn" data-cur="$">$ Доллар</button>
+          <button type="button" class="chip-btn" data-cur="€">€ Евро</button>
+        </div>
+        <div class="break-custom-wrap">
+          <input type="text" id="setCurrency" maxlength="5" placeholder="₩">
+          <span class="small">символ валюты</span>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="setBreak">Перерыв по умолч. (мин)</label>
+            <input type="number" id="setBreak" inputmode="numeric" min="0" max="480" step="5">
+          </div>
+          <div>
+            <label for="setOvertimeStart">Переработка после</label>
+            <input type="time" id="setOvertimeStart">
+          </div>
+        </div>
+
+        <div class="row-2">
+          <div>
+            <label for="setOvertimeMult">Множитель переработки</label>
+            <input type="number" id="setOvertimeMult" inputmode="decimal" min="1" max="5" step="0.1">
+          </div>
+          <div>
+            <label for="setHolidayMult">Множитель праздника</label>
+            <input type="number" id="setHolidayMult" inputmode="decimal" min="1" max="5" step="0.1">
+          </div>
+        </div>
+
+        <button type="button" class="primary" id="saveSettingsBtn">
+          Сохранить настройки
+        </button>
+
+        <button type="button" class="secondary" id="resetSettingsBtn">
+          Сбросить параметры по умолчанию
+        </button>
+      </div>
+
+      <div class="card">
+        <h2>💾 Резервная копия (Бэкап)</h2>
+        <p class="small" id="backupSummary" style="margin-top:0"></p>
+        <p class="small">
+          Сохраняйте копию раз в месяц в «Файлы» или в Избранное Telegram — так данные не пропадут при очистке Safari или смене телефона.
+        </p>
+
+        <button type="button" class="primary" id="exportFileBtn">
+          ⬇️ Скачать бэкап (.json)
+        </button>
+
+        <button type="button" class="secondary" id="copyBackupBtn">
+          📋 Скопировать бэкап текстом
+        </button>
+
+        <button type="button" class="secondary" id="importFileBtn">
+          ⬆️ Восстановить из файла (.json)
+        </button>
+        <input type="file" id="importFileInput" accept=".json,application/json" class="hidden">
+
+        <button type="button" class="secondary" id="togglePasteImportBtn">
+          📥 Вставить бэкап текстом
+        </button>
+
+        <div id="pasteImportBox" class="hidden" style="margin-top:12px">
+          <textarea id="pasteImportText" placeholder="Вставьте сюда скопированный JSON-бэкап..."></textarea>
+          <button type="button" class="primary" id="applyPasteImportBtn" style="margin-top:8px">
+            Восстановить из текста
+          </button>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div id="confirmModal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <p class="modal-text" id="confirmText"></p>
+      <div class="modal-actions">
+        <button type="button" class="edit" id="confirmCancel">Отмена</button>
+        <button type="button" class="delete" id="confirmOk">Подтвердить</button>
+      </div>
+    </div>
+  </div>
+
+
+  <script>
+    (function () {
+      "use strict";
+
+      const STORAGE_KEY = "salaryCalculatorDays";
+      const EXPENSE_KEY = "salaryCalculatorExpenses";
+      const SETTINGS_KEY = "salaryCalculatorSettings";
+
+      const DEFAULT_SETTINGS = {
+        rate: 10300,
+        currency: "₩",
+        defaultBreak: 30,
+        overtimeStart: "17:00",
+        overtimeMultiplier: 1.5,
+        holidayMultiplier: 2
+      };
+
+      const CATEGORIES = [
+        { id: "food", label: "🍔 Еда" },
+        { id: "transport", label: "🚌 Транспорт" },
+        { id: "housing", label: "🏠 Жильё" },
+        { id: "shopping", label: "🛒 Покупки" },
+        { id: "comms", label: "📱 Связь" },
+        { id: "health", label: "💊 Здоровье" },
+        { id: "fun", label: "🎮 Отдых" },
+        { id: "other", label: "📦 Другое" }
+      ];
+
+      const MONTH_NAMES = [
+        "Январь", "Февраль", "Март", "Апрель", "Май", "Июнь",
+        "Июль", "Август", "Сентябрь", "Октябрь", "Ноябрь", "Декабрь"
+      ];
+
+      let days = [];
+      let expenses = [];
+      let settings = Object.assign({}, DEFAULT_SETTINGS);
+
+      let editingId = null;
+      let editingExpenseId = null;
+      let selectedCategory = "food";
+
+      let periodMode = "month";
+      let selectedYear = new Date().getFullYear();
+      let selectedMonth = new Date().getMonth();
+
+      let storageAvailable = true;
+      let toastTimer = null;
+      let pendingConfirmAction = null;
+
+      function generateId() {
+        try {
+          if (window.crypto && typeof window.crypto.randomUUID === "function") {
+            return window.crypto.randomUUID();
+          }
+        } catch (e) {}
+        return (
+          Date.now().toString(36) +
+          "-" +
+          Math.random().toString(36).slice(2, 10) +
+          "-" +
+          Math.random().toString(36).slice(2, 6)
+        );
+      }
+
+      function getTodayISO() {
+        const now = new Date();
+        const y = now.getFullYear();
+        const m = String(now.getMonth() + 1).padStart(2, "0");
+        const d = String(now.getDate()).padStart(2, "0");
+        return y + "-" + m + "-" + d;
+      }
+
+      function getSelectedYearMonth() {
+        return selectedYear + "-" + String(selectedMonth + 1).padStart(2, "0");
+      }
+
+      function getPeriodLabel() {
+        if (periodMode === "all") return "За всё время";
+        return MONTH_NAMES[selectedMonth] + " " + selectedYear;
+      }
+
+      function getCategoryById(id) {
+        return (
+          CATEGORIES.find(function (c) {
+            return c.id === id;
+          }) || CATEGORIES[CATEGORIES.length - 1]
+        );
+      }
+
+      function escapeHTML(value) {
+        return String(value).replace(/[&<>"']/g, function (char) {
+          return {
+            "&": "&amp;",
+            "<": "&lt;",
+            ">": "&gt;",
+            '"': "&quot;",
+            "'": "&#39;"
+          }[char];
+        });
+      }
+
+      function money(value) {
+        const rounded = Math.round(Number(value) || 0);
+        let formatted;
+        try {
+          formatted = rounded.toLocaleString("ru-RU");
+        } catch (e) {
+          formatted = String(rounded);
+        }
+        return formatted + " " + settings.currency;
+      }
+
+      function showToast(message, isError) {
+        const toast = document.getElementById("toast");
+        if (!toast) return;
+        toast.textContent = message;
+        toast.className = "toast show" + (isError ? " error" : "");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("show");
+        }, 2800);
+      }
+
+      function askConfirm(text, okLabel, isDanger, onConfirm) {
+        const modal = document.getElementById("confirmModal");
+        const textEl = document.getElementById("confirmText");
+        const okBtn = document.getElementById("confirmOk");
+        if (!modal || !textEl || !okBtn) {
+          onConfirm();
+          return;
+        }
+        textEl.textContent = text;
+        okBtn.textContent = okLabel || "Подтвердить";
+        okBtn.className = isDanger ? "delete" : "primary";
+        okBtn.style.marginTop = "0";
+        pendingConfirmAction = onConfirm;
+        modal.classList.remove("hidden");
+      }
+
+      function closeConfirm() {
+        const modal = document.getElementById("confirmModal");
+        if (modal) modal.classList.add("hidden");
+        pendingConfirmAction = null;
+      }
+
+      function checkStorage() {
+        try {
+          const testKey = "__finance_test__";
+          window.localStorage.setItem(testKey, "1");
+          window.localStorage.removeItem(testKey);
+          return true;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function loadArray(key) {
+        if (!storageAvailable) return [];
+        try {
+          const raw = window.localStorage.getItem(key);
+          if (!raw) return [];
+          const data = JSON.parse(raw);
+          return Array.isArray(data) ? data : [];
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function sanitizeSettings(raw) {
+        const s = Object.assign({}, DEFAULT_SETTINGS, raw || {});
+        const rate = Number(s.rate);
+        const defBreak = Number(s.defaultBreak);
+        const otMult = Number(s.overtimeMultiplier);
+        const holMult = Number(s.holidayMultiplier);
+        const cur = String(s.currency || "₩").trim().slice(0, 5) || "₩";
+        const otStart = /^\d{2}:\d{2}$/.test(String(s.overtimeStart || ""))
+          ? String(s.overtimeStart)
+          : DEFAULT_SETTINGS.overtimeStart;
+
+        return {
+          rate: Number.isFinite(rate) && rate > 0 ? rate : DEFAULT_SETTINGS.rate,
+          currency: cur,
+          defaultBreak:
+            Number.isFinite(defBreak) && defBreak >= 0 && defBreak <= 480
+              ? Math.round(defBreak)
+              : DEFAULT_SETTINGS.defaultBreak,
+          overtimeStart: otStart,
+          overtimeMultiplier:
+            Number.isFinite(otMult) && otMult >= 1 && otMult <= 5
+              ? otMult
+              : DEFAULT_SETTINGS.overtimeMultiplier,
+          holidayMultiplier:
+            Number.isFinite(holMult) && holMult >= 1 && holMult <= 5
+              ? holMult
+              : DEFAULT_SETTINGS.holidayMultiplier
+        };
+      }
+
+      function loadSettings() {
+        if (!storageAvailable) return Object.assign({}, DEFAULT_SETTINGS);
+        try {
+          const raw = window.localStorage.getItem(SETTINGS_KEY);
+          if (!raw) return Object.assign({}, DEFAULT_SETTINGS);
+          return sanitizeSettings(JSON.parse(raw));
+        } catch (e) {
+          return Object.assign({}, DEFAULT_SETTINGS);
+        }
+      }
+
+      function saveStorage() {
+        if (!storageAvailable) return;
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(days));
+          window.localStorage.setItem(EXPENSE_KEY, JSON.stringify(expenses));
+          window.localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+        } catch (e) {
+          showToast("Не удалось сохранить данные в память браузера.", true);
+        }
+      }
+
+      function updateStatus() {
+        const statusEl = document.getElementById("status");
+        if (!statusEl) return;
+
+        if (!storageAvailable) {
+          statusEl.textContent =
+            "⚠️ Локальный режим: данные не сохранятся после закрытия. Откройте через HTTPS.";
+          statusEl.className = "warn";
+        } else if (navigator.onLine === false) {
+          statusEl.textContent = " Офлайн-режим (данные сохраняются на устройстве)";
+          statusEl.className = "";
+        } else {
+          statusEl.textContent = "";
+          statusEl.className = "";
+        }
+      }
+
+      function openSection(sectionId) {
+        document.getElementById("mainMenu").classList.add("hidden");
+        document.getElementById("earnSection").classList.add("hidden");
+        document.getElementById("expenseSection").classList.add("hidden");
+        document.getElementById("settingsSection").classList.add("hidden");
+
+        const target = document.getElementById(sectionId);
+        if (target) target.classList.remove("hidden");
+
+        const periodBar = document.getElementById("periodBar");
+        if (sectionId === "settingsSection") {
+          periodBar.classList.add("hidden");
+          fillSettingsForm();
+        } else {
+          periodBar.classList.remove("hidden");
+        }
+
+        if (sectionId === "earnSection") {
+          updateShiftPreview();
+        }
+
+        window.scrollTo(0, 0);
+      }
+
+      function goHome() {
+        openSection("mainMenu");
+        render();
+      }
+
+      function setPeriodMode(mode) {
+        periodMode = mode;
+        render();
+      }
+
+      function shiftMonth(delta) {
+        selectedMonth += delta;
+        if (selectedMonth < 0) {
+          selectedMonth = 11;
+          selectedYear -= 1;
+        } else if (selectedMonth > 11) {
+          selectedMonth = 0;
+          selectedYear += 1;
+        }
+        render();
+      }
+
+      function jumpToCurrentMonth() {
+        const now = new Date();
+        selectedYear = now.getFullYear();
+        selectedMonth = now.getMonth();
+        periodMode = "month";
+        render();
+      }
+
+      function syncPeriodToDate(isoDate) {
+        if (periodMode !== "month" || !isoDate || isoDate.length < 7) return;
+        const parts = isoDate.split("-");
+        const y = Number(parts[0]);
+        const m = Number(parts[1]) - 1;
+        if (Number.isInteger(y) && Number.isInteger(m) && m >= 0 && m <= 11) {
+          selectedYear = y;
+          selectedMonth = m;
+        }
+      }
+
+      function matchesPeriod(isoDate) {
+        if (periodMode === "all") return true;
+        if (!isoDate) return false;
+        return String(isoDate).slice(0, 7) === getSelectedYearMonth();
+      }
+
+      function timeToMinutes(t) {
+        const parts = String(t || "").split(":");
+        const h = Number(parts[0]);
+        const m = Number(parts[1]);
+        if (!Number.isFinite(h) || !Number.isFinite(m) || h < 0 || h > 23 || m < 0 || m > 59) {
+          throw new Error("Некорректный формат времени");
+        }
+        return h * 60 + m;
+      }
+
+      function calculate(day) {
+        if (!day || !day.start || !day.end) {
+          throw new Error("Укажите время начала и окончания");
+        }
+
+        const start = timeToMinutes(day.start);
+        let end = timeToMinutes(day.end);
+
+        if (end === start) {
+          throw new Error("Время начала и окончания не могут совпадать");
+        }
+
+        let isNightShift = false;
+        if (end < start) {
+          end += 24 * 60;
+          isNightShift = true;
+        }
+
+        const rawDuration = end - start;
+        const breakMinutes =
+          day.breakMinutes !== undefined && day.breakMinutes !== null && day.breakMinutes !== ""
+            ? Math.max(0, Math.round(Number(day.breakMinutes)))
+            : settings.defaultBreak;
+
+        if (!Number.isFinite(breakMinutes) || breakMinutes < 0) {
+          throw new Error("Некорректное значение перерыва");
+        }
+
+        if (breakMinutes >= rawDuration) {
+          throw new Error("Перерыв не может быть больше или равен длительности смены");
+        }
+
+        const overtimeStart = timeToMinutes(settings.overtimeStart);
+        const rawNormal = Math.max(0, Math.min(end, overtimeStart) - start);
+        const rawOvertime = Math.max(0, end - Math.max(start, overtimeStart));
+
+        const breakFromNormal = Math.min(rawNormal, breakMinutes);
+        const remainingBreak = breakMinutes - breakFromNormal;
+
+        const normalMinutes = rawNormal - breakFromNormal;
+        const overtimeMinutes = Math.max(0, rawOvertime - remainingBreak);
+        const paidMinutes = normalMinutes + overtimeMinutes;
+
+        const rate = settings.rate;
+        const normalMult = day.holiday ? settings.holidayMultiplier : 1;
+        const overtimeMult = day.holiday
+          ? Math.max(settings.holidayMultiplier, settings.overtimeMultiplier)
+          : settings.overtimeMultiplier;
+
+        const normalPay = (normalMinutes / 60) * rate * normalMult;
+        const overtimePay = (overtimeMinutes / 60) * rate * overtimeMult;
+
+        return {
+          normal: normalMinutes / 60,
+          overtime: overtimeMinutes / 60,
+          total: paidMinutes / 60,
+          holiday: day.holiday ? paidMinutes / 60 : 0,
+          breakMinutes: breakMinutes,
+          isNightShift: isNightShift,
+          money: normalPay + overtimePay
+        };
+      }
+
+      function setBreakValue(minutes) {
+        const val = Math.max(0, Math.min(480, Math.round(Number(minutes) || 0)));
+        document.getElementById("breakInput").value = val;
+        const chips = document.querySelectorAll("#breakChips .chip-btn");
+        chips.forEach(function (btn) {
+          const b = Number(btn.getAttribute("data-break"));
+          btn.classList.toggle("active", b === val);
+        });
+        updateShiftPreview();
+      }
+
+      function updateShiftPreview() {
+        const previewEl = document.getElementById("shiftPreview");
+        if (!previewEl) return;
+
+        const start = document.getElementById("start").value;
+        const end = document.getElementById("end").value;
+        const breakVal = document.getElementById("breakInput").value;
+        const holiday = document.getElementById("holiday").checked;
+
+        if (!start || !end) {
+          previewEl.className = "preview-box";
+          previewEl.textContent = "Выберите время начала и окончания смены.";
+          return;
+        }
+
+        try {
+          const c = calculate({
+            start: start,
+            end: end,
+            breakMinutes: breakVal === "" ? 0 : Number(breakVal),
+            holiday: holiday
+          });
+
+          const nightTag = c.isNightShift ? "🌙 Ночная смена (+1 день) · " : "";
+          previewEl.className = "preview-box";
+          previewEl.innerHTML =
+            nightTag +
+            "К оплате: <strong>" +
+            c.total.toFixed(2) +
+            " ч.</strong> (обычн. " +
+            c.normal.toFixed(2) +
+            " ч., перераб. " +
+            c.overtime.toFixed(2) +
+            " ч.) → <strong>" +
+            escapeHTML(money(c.money)) +
+            "</strong>";
+        } catch (err) {
+          previewEl.className = "preview-box warn";
+          previewEl.textContent = "⚠️ " + (err.message || "Проверьте время смены");
+        }
+      }
+
+      function saveDay() {
+        try {
+          const breakRaw = document.getElementById("breakInput").value;
+          const breakMinutes = breakRaw === "" ? 0 : Math.round(Number(breakRaw));
+
+          const day = {
+            id: editingId || generateId(),
+            date: document.getElementById("date").value,
+            start: document.getElementById("start").value,
+            end: document.getElementById("end").value,
+            breakMinutes: breakMinutes,
+            holiday: document.getElementById("holiday").checked
+          };
+
+          if (!day.date || !day.start || !day.end) {
+            showToast("Заполни дату и время смены", true);
+            return;
+          }
+
+          calculate(day);
+
+          const isEdit = Boolean(editingId);
+          if (isEdit) {
+            days = days.map(function (d) {
+              return d.id === editingId ? day : d;
+            });
+          } else {
+            days.push(day);
+          }
+
+          syncPeriodToDate(day.date);
+          saveStorage();
+          cancelEdit();
+          render();
+          showToast(isEdit ? "Смена обновлена" : "Смена добавлена");
+        } catch (error) {
+          showToast(error.message || "Ошибка при сохранении", true);
+        }
+      }
+
+      function editDay(id) {
+        const day = days.find(function (d) {
+          return d.id === id;
+        });
+        if (!day) return;
+
+        editingId = id;
+        document.getElementById("shiftFormTitle").textContent = "✏️ Редактировать смену";
+        document.getElementById("date").value = day.date;
+        document.getElementById("start").value = day.start;
+        document.getElementById("end").value = day.end;
+        document.getElementById("holiday").checked = Boolean(day.holiday);
+        setBreakValue(
+          day.breakMinutes !== undefined ? day.breakMinutes : settings.defaultBreak
+        );
+
+        document.getElementById("saveButton").textContent = "Сохранить изменения";
+        document.getElementById("cancelButton").classList.remove("hidden");
+
+        document.getElementById("shiftFormTitle").scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      }
+
+      function cancelEdit() {
+        editingId = null;
+        document.getElementById("shiftFormTitle").textContent = "📝 Добавить рабочий день";
+        document.getElementById("date").value = getTodayISO();
+        document.getElementById("start").value = "08:30";
+        document.getElementById("end").value = "17:00";
+        document.getElementById("holiday").checked = false;
+        setBreakValue(settings.defaultBreak);
+
+        document.getElementById("saveButton").textContent = "Добавить смену";
+        document.getElementById("cancelButton").classList.add("hidden");
+      }
+
+      function removeDay(id) {
+        askConfirm("Удалить эту смену?", "Удалить", true, function () {
+          days = days.filter(function (d) {
+            return d.id !== id;
+          });
+          if (editingId === id) {
+            cancelEdit();
+          }
+          saveStorage();
+          render();
+          showToast("Смена удалена");
+        });
+      }
+
+      function renderCategoryChips() {
+        const grid = document.getElementById("categoryGrid");
+        if (!grid) return;
+
+        let html = "";
+        CATEGORIES.forEach(function (cat) {
+          const activeClass = cat.id === selectedCategory ? " active" : "";
+          html +=
+            '<button type="button" class="chip-btn' +
+            activeClass +
+            '" data-cat="' +
+            escapeHTML(cat.id) +
+            '">' +
+            escapeHTML(cat.label) +
+            "</button>";
+        });
+        grid.innerHTML = html;
+      }
+
+      function selectCategory(catId) {
+        selectedCategory = getCategoryById(catId).id;
+        renderCategoryChips();
+      }
+
+      function saveExpense() {
+        const date = document.getElementById("expenseDate").value;
+        const rawAmount = document.getElementById("expenseAmount").value.trim().replace(",", ".");
+        const amount = Math.round(Number(rawAmount));
+        const descInput = document.getElementById("expenseDescription").value.trim();
+
+        if (!date) {
+          showToast("Выбери дату", true);
+          return;
+        }
+
+        if (!Number.isSafeInteger(amount) || amount <= 0) {
+          showToast("Введи корректную сумму", true);
+          return;
+        }
+
+        const cat = getCategoryById(selectedCategory);
+        const description = descInput || cat.label.replace(/^[^\s]+\s*/, "");
+
+        const isEdit = Boolean(editingExpenseId);
+        const expense = {
+          id: editingExpenseId || generateId(),
+          date: date,
+          amount: amount,
+          category: cat.id,
+          description: description
+        };
+
+        if (isEdit) {
+          expenses = expenses.map(function (e) {
+            return e.id === editingExpenseId ? expense : e;
+          });
+        } else {
+          expenses.push(expense);
+        }
+
+        syncPeriodToDate(date);
+        saveStorage();
+        cancelExpenseEdit();
+        render();
+        showToast(isEdit ? "Расход обновлён" : "Расход добавлен");
+      }
+
+      function editExpense(id) {
+        const expense = expenses.find(function (e) {
+          return e.id === id;
+        });
+        if (!expense) return;
+
+        editingExpenseId = id;
+        document.getElementById("expenseFormTitle").textContent = "✏️ Редактировать расход";
+        document.getElementById("expenseDate").value = expense.date;
+        document.getElementById("expenseAmount").value = expense.amount;
+        document.getElementById("expenseDescription").value = expense.description || "";
+        selectCategory(expense.category || "other");
+
+        document.getElementById("expenseSaveButton").textContent = "Сохранить изменения";
+        document.getElementById("expenseCancelButton").classList.remove("hidden");
+
+        document.getElementById("expenseFormTitle").scrollIntoView({
+          behavior: "smooth",
+          block: "start"
+        });
+      }
+
+      function cancelExpenseEdit() {
+        editingExpenseId = null;
+        document.getElementById("expenseFormTitle").textContent = "➕ Добавить расход";
+        document.getElementById("expenseDate").value = getTodayISO();
+        document.getElementById("expenseAmount").value = "";
+        document.getElementById("expenseDescription").value = "";
+        selectCategory("food");
+
+        document.getElementById("expenseSaveButton").textContent = "Добавить расход";
+        document.getElementById("expenseCancelButton").classList.add("hidden");
+      }
+
+      function removeExpense(id) {
+        askConfirm("Удалить этот расход?", "Удалить", true, function () {
+          expenses = expenses.filter(function (e) {
+            return e.id !== id;
+          });
+          if (editingExpenseId === id) {
+            cancelExpenseEdit();
+          }
+          saveStorage();
+          render();
+          showToast("Расход удалён");
+        });
+      }
+
+      function syncCurrencyChips(cur) {
+        document.querySelectorAll("#currencyChips .chip-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-cur") === cur);
+        });
+      }
+
+      function fillSettingsForm() {
+        document.getElementById("setRate").value = settings.rate;
+        document.getElementById("setCurrency").value = settings.currency;
+        document.getElementById("setBreak").value = settings.defaultBreak;
+        document.getElementById("setOvertimeStart").value = settings.overtimeStart;
+        document.getElementById("setOvertimeMult").value = settings.overtimeMultiplier;
+        document.getElementById("setHolidayMult").value = settings.holidayMultiplier;
+        syncCurrencyChips(settings.currency);
+
+        document.getElementById("backupSummary").textContent =
+          "Сейчас в памяти: " + days.length + " смен и " + expenses.length + " расходов.";
+      }
+
+      function saveSettingsFromForm() {
+        const rate = Number(document.getElementById("setRate").value);
+        const currency = document.getElementById("setCurrency").value.trim().slice(0, 5);
+        const defaultBreak = Number(document.getElementById("setBreak").value);
+        const overtimeStart = document.getElementById("setOvertimeStart").value;
+        const overtimeMultiplier = Number(document.getElementById("setOvertimeMult").value);
+        const holidayMultiplier = Number(document.getElementById("setHolidayMult").value);
+
+        if (!Number.isFinite(rate) || rate <= 0) {
+          showToast("Введи корректную часовую ставку", true);
+          return;
+        }
+        if (!currency) {
+          showToast("Укажи символ валюты", true);
+          return;
+        }
+        if (!Number.isFinite(defaultBreak) || defaultBreak < 0 || defaultBreak > 480) {
+          showToast("Перерыв должен быть от 0 до 480 минут", true);
+          return;
+        }
+        if (!/^\d{2}:\d{2}$/.test(overtimeStart)) {
+          showToast("Укажи корректное время начала переработки", true);
+          return;
+        }
+        if (!Number.isFinite(overtimeMultiplier) || overtimeMultiplier < 1 || overtimeMultiplier > 5) {
+          showToast("Множитель переработки: от 1 до 5", true);
+          return;
+        }
+        if (!Number.isFinite(holidayMultiplier) || holidayMultiplier < 1 || holidayMultiplier > 5) {
+          showToast("Множитель праздника: от 1 до 5", true);
+          return;
+        }
+
+        settings = sanitizeSettings({
+          rate: rate,
+          currency: currency,
+          defaultBreak: defaultBreak,
+          overtimeStart: overtimeStart,
+          overtimeMultiplier: overtimeMultiplier,
+          holidayMultiplier: holidayMultiplier
+        });
+
+        saveStorage();
+        if (!editingId) {
+          setBreakValue(settings.defaultBreak);
+        }
+        render();
+        showToast("Настройки сохранены");
+      }
+
+      function resetSettingsToDefault() {
+        askConfirm("Сбросить ставку, перерыв и валюту к исходным значениям?", "Сбросить", false, function () {
+          settings = Object.assign({}, DEFAULT_SETTINGS);
+          saveStorage();
+          fillSettingsForm();
+          if (!editingId) {
+            setBreakValue(settings.defaultBreak);
+          }
+          render();
+          showToast("Настройки сброшены");
+        });
+      }
+
+      function buildBackupPayload() {
+        return JSON.stringify(
+          {
+            app: "MyFinance",
+            version: 2,
+            exportedAt: new Date().toISOString(),
+            settings: settings,
+            days: days,
+            expenses: expenses
+          },
+          null,
+          2
+        );
+      }
+
+      function exportBackupFile() {
+        try {
+          const json = buildBackupPayload();
+          const blob = new Blob([json], { type: "application/json;charset=utf-8" });
+          const url = URL.createObjectURL(blob);
+          const a = document.createElement("a");
+          a.href = url;
+          a.download = "finansy-backup-" + getTodayISO() + ".json";
+          document.body.appendChild(a);
+          a.click();
+          document.body.removeChild(a);
+          setTimeout(function () {
+            URL.revokeObjectURL(url);
+          }, 1500);
+          showToast("Бэкап сохранён");
+        } catch (e) {
+          showToast("Не удалось скачать файл. Используйте «Скопировать бэкап».", true);
+        }
+      }
+
+      function copyBackupText() {
+        const json = buildBackupPayload();
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard
+            .writeText(json)
+            .then(function () {
+              showToast("Бэкап скопирован в буфер обмена");
+            })
+            .catch(function () {
+              fallbackCopy(json);
+            });
+        } else {
+          fallbackCopy(json);
+        }
+      }
+
+      function fallbackCopy(text) {
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.focus();
+          ta.select();
+          document.execCommand("copy");
+          document.body.removeChild(ta);
+          showToast("Бэкап скопирован в буфер обмена");
+        } catch (e) {
+          showToast("Не удалось скопировать текст", true);
+        }
+      }
+
+      function processImportedJSON(rawText) {
+        let parsed;
+        try {
+          parsed = JSON.parse(rawText);
+        } catch (e) {
+          showToast("Ошибка: файл не является корректным JSON", true);
+          return;
+        }
+
+        if (!parsed || typeof parsed !== "object") {
+          showToast("Неверный формат бэкапа", true);
+          return;
+        }
+
+        const importedDays = Array.isArray(parsed.days) ? parsed.days : null;
+        const importedExpenses = Array.isArray(parsed.expenses) ? parsed.expenses : null;
+
+        if (!importedDays && !importedExpenses) {
+          showToast("В файле нет данных о сменах или расходах", true);
+          return;
+        }
+
+        const safeDays = (importedDays || []).filter(function (d) {
+          return d && typeof d.date === "string" && typeof d.start === "string" && typeof d.end === "string";
+        }).map(function (d) {
+          return {
+            id: d.id ? String(d.id) : generateId(),
+            date: String(d.date),
+            start: String(d.start),
+            end: String(d.end),
+            breakMinutes:
+              d.breakMinutes !== undefined && Number.isFinite(Number(d.breakMinutes))
+                ? Math.max(0, Math.round(Number(d.breakMinutes)))
+                : settings.defaultBreak,
+            holiday: Boolean(d.holiday)
+          };
+        });
+
+        const safeExpenses = (importedExpenses || []).filter(function (e) {
+          return e && typeof e.date === "string" && Number(e.amount) > 0;
+        }).map(function (e) {
+          return {
+            id: e.id ? String(e.id) : generateId(),
+            date: String(e.date),
+            amount: Math.round(Number(e.amount)),
+            category: getCategoryById(e.category || "other").id,
+            description: String(e.description || "")
+          };
+        });
+
+        const importedSettings = parsed.settings ? sanitizeSettings(parsed.settings) : settings;
+
+        const msg =
+          "Найдено в резервной копии:\n" +
+          "• Смен: " + safeDays.length + "\n" +
+          "• Расходов: " + safeExpenses.length + "\n\n" +
+          "Заменить текущие данные на этом устройстве?";
+
+        askConfirm(msg, "Восстановить", false, function () {
+          days = safeDays;
+          expenses = safeExpenses;
+          settings = importedSettings;
+          saveStorage();
+          cancelEdit();
+          cancelExpenseEdit();
+          fillSettingsForm();
+          render();
+          document.getElementById("pasteImportText").value = "";
+          document.getElementById("pasteImportBox").classList.add("hidden");
+          showToast("Данные успешно восстановлены");
+        });
+      }
+
+      function render() {
+        const isMonth = periodMode === "month";
+        document.getElementById("modeMonthBtn").classList.toggle("active", isMonth);
+        document.getElementById("modeAllBtn").classList.toggle("active", !isMonth);
+        document.getElementById("monthNav").classList.toggle("hidden", !isMonth);
+        document.getElementById("currentMonthBtn").textContent =
+          MONTH_NAMES[selectedMonth] + " " + selectedYear;
+
+        const periodText = getPeriodLabel();
+        document.getElementById("balanceCaption").textContent =
+          isMonth ? "ОСТАТОК · " + periodText.toUpperCase() : "ОБЩИЙ ОСТАТОК ЗА ВСЁ ВРЕМЯ";
+        document.getElementById("earnStatsTitle").textContent = "📊 Зарплата · " + periodText;
+        document.getElementById("expenseStatsTitle").textContent = "📊 Расходы · " + periodText;
+
+        document.getElementById("holidayLabelText").textContent =
+          "Праздничный день (×" + settings.holidayMultiplier + ")";
+        document.getElementById("expenseAmountLabel").textContent =
+          "Сумма (" + settings.currency + ")";
+
+        const filteredDays = days.filter(function (d) {
+          return matchesPeriod(d.date);
+        });
+        const filteredExpenses = expenses.filter(function (e) {
+          return matchesPeriod(e.date);
+        });
+
+        let totalMoney = 0;
+        let totalHours = 0;
+        let normalHours = 0;
+        let overtimeHours = 0;
+        let holidayHours = 0;
+        let expenseTotal = 0;
+        const categoryTotals = {};
+
+        filteredDays.forEach(function (day) {
+          try {
+            const c = calculate(day);
+            totalMoney += c.money;
+            totalHours += c.total;
+            normalHours += c.normal;
+            overtimeHours += c.overtime;
+            holidayHours += c.holiday;
+          } catch (e) {}
+        });
+
+        filteredExpenses.forEach(function (expense) {
+          const val = Number(expense.amount);
+          if (Number.isFinite(val) && val > 0) {
+            expenseTotal += val;
+            const catId = getCategoryById(expense.category || "other").id;
+            categoryTotals[catId] = (categoryTotals[catId] || 0) + val;
+          }
+        });
+
+        const balance = totalMoney - expenseTotal;
+
+        document.getElementById("balance").textContent = money(balance);
+        document.getElementById("earned").textContent = money(totalMoney);
+        document.getElementById("spent").textContent = money(expenseTotal);
+        document.getElementById("balance").className =
+          "amount " + (balance >= 0 ? "green" : "red");
+        document.getElementById("periodCounts").textContent =
+          "Смен: " + filteredDays.length + " · Расходов: " + filteredExpenses.length;
+
+        document.getElementById("totalHours").textContent = totalHours.toFixed(2) + " ч.";
+        document.getElementById("normalHours").textContent = normalHours.toFixed(2) + " ч.";
+        document.getElementById("overtimeHours").textContent = overtimeHours.toFixed(2) + " ч.";
+        document.getElementById("holidayHours").textContent = holidayHours.toFixed(2) + " ч.";
+        document.getElementById("totalMoney").textContent = money(totalMoney);
+
+        document.getElementById("expenseTotal").textContent = money(expenseTotal);
+        document.getElementById("expenseEarned").textContent = money(totalMoney);
+        document.getElementById("expenseSpent").textContent = money(expenseTotal);
+        document.getElementById("expenseBalance").textContent = money(balance);
+        document.getElementById("expenseBalance").className = balance >= 0 ? "green" : "red";
+
+        const breakdownWrap = document.getElementById("categoryBreakdownWrap");
+        const breakdownEl = document.getElementById("categoryBreakdown");
+        const catEntries = Object.keys(categoryTotals)
+          .map(function (catId) {
+            return { cat: getCategoryById(catId), total: categoryTotals[catId] };
+          })
+          .sort(function (a, b) {
+            return b.total - a.total;
+          });
+
+        if (catEntries.length > 0 && expenseTotal > 0) {
+          let catHTML = "";
+          catEntries.forEach(function (entry) {
+            const pct = Math.round((entry.total / expenseTotal) * 100);
+            catHTML +=
+              '<div class="cat-row">' +
+              '<div class="cat-row-head">' +
+              "<span>" + escapeHTML(entry.cat.label) + "</span>" +
+              "<b>" + escapeHTML(money(entry.total)) + " (" + pct + "%)</b>" +
+              "</div>" +
+              '<div class="cat-bar-bg"><div class="cat-bar-fill" style="width:' + pct + '%"></div></div>' +
+              "</div>";
+          });
+          breakdownEl.innerHTML = catHTML;
+          breakdownWrap.classList.remove("hidden");
+        } else {
+          breakdownWrap.classList.add("hidden");
+        }
+
+        const sortedDays = filteredDays.slice().sort(function (a, b) {
+          return String(b.date || "").localeCompare(String(a.date || ""));
+        });
+
+        let workHTML = "";
+        sortedDays.forEach(function (day) {
+          let c;
+          try {
+            c = calculate(day);
+          } catch (e) {
+            return;
+          }
+
+          workHTML +=
+            '<div class="day">' +
+            "<div>" +
+            "<b>" + escapeHTML(day.date) + "</b>" +
+            (day.holiday ? '<span class="badge holiday">🎉 Праздник</span>' : "") +
+            (c.isNightShift ? '<span class="badge night">🌙 Ночная</span>' : "") +
+            "</div>" +
+            '<div class="stat">' +
+            "<span>" + escapeHTML(day.start) + " — " + escapeHTML(day.end) + "</span>" +
+            "<b>" + c.total.toFixed(2) + " ч.</b>" +
+            "</div>" +
+            '<div class="small">' +
+            "Обычные: " + c.normal.toFixed(2) + " ч. | Переработка: " + c.overtime.toFixed(2) + " ч. | Перерыв: " + c.breakMinutes + " мин" +
+            "</div>" +
+            '<p class="green" style="margin:8px 0 0"><b>' + escapeHTML(money(c.money)) + "</b></p>" +
+            '<div class="actions">' +
+            '<button type="button" class="edit" data-action="edit-day" data-id="' + escapeHTML(day.id) + '">Изменить</button>' +
+            '<button type="button" class="delete" data-action="delete-day" data-id="' + escapeHTML(day.id) + '">Удалить</button>' +
+            "</div>" +
+            "</div>";
+        });
+
+        document.getElementById("history").innerHTML =
+          workHTML || '<p class="small" style="margin:0">Нет смен за выбранный период.</p>';
+
+        const sortedExpenses = filteredExpenses.slice().sort(function (a, b) {
+          return String(b.date || "").localeCompare(String(a.date || ""));
+        });
+
+        let expenseHTML = "";
+        sortedExpenses.forEach(function (expense) {
+          const cat = getCategoryById(expense.category || "other");
+          expenseHTML +=
+            '<div class="day">' +
+            "<div>" +
+            "<b>" + escapeHTML(expense.date) + "</b>" +
+            '<span class="badge">' + escapeHTML(cat.label) + "</span>" +
+            "</div>" +
+            (expense.description
+              ? '<p style="color:#cbd5e1;margin:8px 0 4px">' + escapeHTML(expense.description) + "</p>"
+              : "") +
+            '<p class="red" style="margin:6px 0 0"><b>- ' + escapeHTML(money(expense.amount)) + "</b></p>" +
+            '<div class="actions">' +
+            '<button type="button" class="edit" data-action="edit-expense" data-id="' + escapeHTML(expense.id) + '">Изменить</button>' +
+            '<button type="button" class="delete" data-action="delete-expense" data-id="' + escapeHTML(expense.id) + '">Удалить</button>' +
+            "</div>" +
+            "</div>";
+        });
+
+        document.getElementById("expenseHistory").innerHTML =
+          expenseHTML || '<p class="small" style="margin:0">Нет расходов за выбранный период.</p>';
+
+        updateShiftPreview();
+      }
+
+      function bindEvents() {
+        document.getElementById("modeMonthBtn").addEventListener("click", function () {
+          setPeriodMode("month");
+        });
+        document.getElementById("modeAllBtn").addEventListener("click", function () {
+          setPeriodMode("all");
+        });
+        document.getElementById("prevMonthBtn").addEventListener("click", function () {
+          shiftMonth(-1);
+        });
+        document.getElementById("nextMonthBtn").addEventListener("click", function () {
+          shiftMonth(1);
+        });
+        document.getElementById("currentMonthBtn").addEventListener("click", jumpToCurrentMonth);
+
+        document.getElementById("openEarnBtn").addEventListener("click", function () {
+          openSection("earnSection");
+        });
+        document.getElementById("openExpenseBtn").addEventListener("click", function () {
+          openSection("expenseSection");
+        });
+        document.getElementById("openSettingsBtn").addEventListener("click", function () {
+          openSection("settingsSection");
+        });
+        document.getElementById("backFromEarnBtn").addEventListener("click", goHome);
+        document.getElementById("backFromExpenseBtn").addEventListener("click", goHome);
+        document.getElementById("backFromSettingsBtn").addEventListener("click", goHome);
+
+        document.getElementById("saveButton").addEventListener("click", saveDay);
+        document.getElementById("cancelButton").addEventListener("click", cancelEdit);
+
+        document.getElementById("start").addEventListener("input", updateShiftPreview);
+        document.getElementById("end").addEventListener("input", updateShiftPreview);
+        document.getElementById("holiday").addEventListener("change", updateShiftPreview);
+        document.getElementById("breakInput").addEventListener("input", function (e) {
+          const val = Number(e.target.value);
+          document.querySelectorAll("#breakChips .chip-btn").forEach(function (btn) {
+            btn.classList.toggle("active", Number(btn.getAttribute("data-break")) === val);
+          });
+          updateShiftPreview();
+        });
+        document.getElementById("breakChips").addEventListener("click", function (e) {
+          const btn = e.target.closest("button[data-break]");
+          if (!btn) return;
+          setBreakValue(Number(btn.getAttribute("data-break")));
+        });
+
+        document.getElementById("categoryGrid").addEventListener("click", function (e) {
+          const btn = e.target.closest("button[data-cat]");
+          if (!btn) return;
+          selectCategory(btn.getAttribute("data-cat"));
+        });
+        document.getElementById("expenseSaveButton").addEventListener("click", saveExpense);
+        document.getElementById("expenseCancelButton").addEventListener("click", cancelExpenseEdit);
+
+        document.getElementById("history").addEventListener("click", function (e) {
+          const btn = e.target.closest("button[data-action]");
+          if (!btn) return;
+          const id = btn.getAttribute("data-id");
+          const action = btn.getAttribute("data-action");
+          if (action === "edit-day") editDay(id);
+          if (action === "delete-day") removeDay(id);
+        });
+
+        document.getElementById("expenseHistory").addEventListener("click", function (e) {
+          const btn = e.target.closest("button[data-action]");
+          if (!btn) return;
+          const id = btn.getAttribute("data-id");
+          const action = btn.getAttribute("data-action");
+          if (action === "edit-expense") editExpense(id);
+          if (action === "delete-expense") removeExpense(id);
+        });
+
+        document.getElementById("currencyChips").addEventListener("click", function (e) {
+          const btn = e.target.closest("button[data-cur]");
+          if (!btn) return;
+          const cur = btn.getAttribute("data-cur");
+          document.getElementById("setCurrency").value = cur;
+          syncCurrencyChips(cur);
+        });
+        document.getElementById("setCurrency").addEventListener("input", function (e) {
+          syncCurrencyChips(e.target.value.trim());
+        });
+        document.getElementById("saveSettingsBtn").addEventListener("click", saveSettingsFromForm);
+        document.getElementById("resetSettingsBtn").addEventListener("click", resetSettingsToDefault);
+
+        document.getElementById("exportFileBtn").addEventListener("click", exportBackupFile);
+        document.getElementById("copyBackupBtn").addEventListener("click", copyBackupText);
+        document.getElementById("importFileBtn").addEventListener("click", function () {
+          const input = document.getElementById("importFileInput");
+          input.value = "";
+          input.click();
+        });
+        document.getElementById("importFileInput").addEventListener("change", function (e) {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          const reader = new FileReader();
+          reader.onload = function () {
+            processImportedJSON(String(reader.result || ""));
+          };
+          reader.onerror = function () {
+            showToast("Не удалось прочитать выбранный файл", true);
+          };
+          reader.readAsText(file, "utf-8");
+        });
+        document.getElementById("togglePasteImportBtn").addEventListener("click", function () {
+          document.getElementById("pasteImportBox").classList.toggle("hidden");
+        });
+        document.getElementById("applyPasteImportBtn").addEventListener("click", function () {
+          const text = document.getElementById("pasteImportText").value.trim();
+          if (!text) {
+            showToast("Вставьте текст резервной копии", true);
+            return;
+          }
+          processImportedJSON(text);
+        });
+
+        document.getElementById("confirmCancel").addEventListener("click", closeConfirm);
+        document.getElementById("confirmOk").addEventListener("click", function () {
+          const action = pendingConfirmAction;
+          closeConfirm();
+          if (typeof action === "function") action();
+        });
+        document.getElementById("confirmModal").addEventListener("click", function (e) {
+          if (e.target === e.currentTarget) closeConfirm();
+        });
+
+        window.addEventListener("online", updateStatus);
+        window.addEventListener("offline", updateStatus);
+      }
+
+      // Сброс старого Service Worker, если ранее загружалась PWA-версия
+      function cleanupOldServiceWorkers() {
+        try {
+          if ("serviceWorker" in navigator && typeof navigator.serviceWorker.getRegistrations === "function") {
+            navigator.serviceWorker.getRegistrations().then(function (regs) {
+              regs.forEach(function (reg) {
+                reg.unregister();
+              });
+            }).catch(function () {});
+          }
+        } catch (e) {}
+      }
+
+      function init() {
+        cleanupOldServiceWorkers();
+        storageAvailable = checkStorage();
+        settings = loadSettings();
+        days = loadArray(STORAGE_KEY);
+        expenses = loadArray(EXPENSE_KEY);
+
+        const today = getTodayISO();
+        document.getElementById("date").value = today;
+        document.getElementById("expenseDate").value = today;
+
+        renderCategoryChips();
+        setBreakValue(settings.defaultBreak);
+        bindEvents();
+        updateStatus();
+        render();
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener("DOMContentLoaded", init);
+      } else {
+        init();
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
